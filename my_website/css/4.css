@@ -5,19 +5,15 @@ body {
     color: #333333;
     background-color: #f7f5f0;
 }
-
-/* header and menu */
 header {
     background-color: #3f1212;
     color: white;
     text-align: center;
     padding: 16px;
 }
-
 header h1 {
     margin: 0;
 }
-
 nav ul {
     display: flex;
     justify-content: center;
@@ -26,7 +22,6 @@ nav ul {
     padding: 0;
     margin: 8px 0 0 0;
 }
-
 nav a {
     color: white;
     text-decoration: none;
@@ -37,8 +32,6 @@ nav a:hover, nav a:focus {
     background-color: gray;
     border-radius: 5px;
 }
-
-/* main content */
 main {
     max-width: 900px;
     margin: 0 auto;
@@ -49,11 +42,9 @@ h2 {
     text-align: center;
     color: #3f1212;
 }
-
 p {
     text-align: center;
 }
-
 img {
     display: block;
     max-width: 100%;
@@ -61,20 +52,16 @@ img {
     margin: 0 auto;
     border-radius: 10px;
 }
-
-/* table on the books page */
 table {
     width: 100%;
     border-collapse: collapse;
     background-color: white;
 }
-
 th, td {
     border: 1px solid #999999;
     padding: 10px;
     text-align: left;
 }
-
 th {
     background-color: #3f1212;
     color: white;
@@ -84,8 +71,6 @@ tfoot td {
     text-align: center;
     font-style: italic;
 }
-
-/* footer */
 footer {
     background-color: #3f1212;
     color: white;
@@ -96,17 +81,13 @@ footer {
 footer a {
     color: white;
 }
-
-/* about page */
 h3 {
     color: #3f1212;
     border-bottom: 2px solid gray;
 }
-
 main li {
     margin-bottom: 6px;
 }
-
 blockquote {
     margin: 32px 0 0 0;
     padding: 16px;
@@ -116,8 +97,6 @@ blockquote {
     background-color: white;
     border-left: 4px solid #3f1212;
 }
-
-/* contact page form */
 form {
     max-width: 500px;
     margin: 0 auto;
@@ -126,7 +105,6 @@ form {
     border: 1px solid #cccccc;
     border-radius: 10px;
 }
-
 input, select, textarea {
     font: inherit;
     padding: 6px;
@@ -150,7 +128,6 @@ input[type="submit"] {
     padding: 8px 24px;
     cursor: pointer;
 }
-
 input[type="submit"]:hover {
     background-color: gray;
 }
